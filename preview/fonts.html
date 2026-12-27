@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Font styles</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:wght@500;700&amp;family=Libre+Franklin:wght@400;600&amp;family=Literata:wght@600&amp;family=Figtree:wght@400;600&amp;family=Source+Serif+4:wght@600&amp;family=Source+Sans+3:wght@400;600&amp;family=Source+Code+Pro:wght@500&amp;family=Bodoni+Moda:wght@700&amp;family=Hanken+Grotesk:wght@400;600&amp;family=Young+Serif&amp;family=Karla:wght@400;700&amp;family=Instrument+Serif&amp;family=Instrument+Sans:wght@400;600&amp;family=IBM+Plex+Sans+Condensed:wght@600&amp;family=IBM+Plex+Sans:wght@400;500&amp;family=IBM+Plex+Mono:wght@500&amp;family=Red+Hat+Display:wght@700&amp;family=Red+Hat+Text:wght@400;500&amp;family=Red+Hat+Mono:wght@500&amp;family=Overpass:wght@400;600;700&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass+Mono:wght@500&amp;family=STIX+Two+Text:wght@600&amp;family=Public+Sans:wght@400;600;700&amp;family=Fira+Code:wght@500&amp;family=Archivo:wght@400;500;600;800&amp;family=Martian+Mono&amp;family=Atkinson+Hyperlegible+Next:wght@400;600;700&amp;family=Atkinson+Hyperlegible+Mono:wght@500&amp;family=Fraunces:wght@600&amp;family=Nunito+Sans:wght@400;700&amp;family=Gloock&amp;family=Mulish:wght@400;700&amp;family=Bricolage+Grotesque:wght@700&amp;family=Onest:wght@400;500&amp;family=Petrona:wght@700&amp;family=Alegreya+Sans:wght@400;700&amp;family=Lora:wght@600&amp;family=Baloo+2:wght@700;800&amp;family=Nunito:wght@400;700&amp;family=Lilita+One&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&amp;family=Unbounded:wght@700&amp;family=Fredoka:wght@600&amp;family=Lexend:wght@400;500&amp;family=Shantell+Sans:wght@400;700&amp;family=Cormorant+Garamond:wght@500;600&amp;family=Jost:wght@300;400&amp;family=Italiana&amp;family=Tenor+Sans&amp;family=Marcellus&amp;family=Cinzel:wght@600&amp;family=Raleway:wght@400;600&amp;family=Archivo+Black&amp;family=Space+Mono:wght@400;700&amp;family=Syne:wght@800&amp;family=Manrope:wght@400;600&amp;family=Major+Mono+Display&amp;family=Courier+Prime:wght@400;700&amp;family=Big+Shoulders+Stencil:wght@800&amp;family=Barlow:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shrikhand&amp;family=Cabin:wght@400;600&amp;family=Limelight&amp;family=Josefin+Sans:wght@400;600&amp;family=Pixelify+Sans:wght@600&amp;family=Special+Elite&amp;family=Yellowtail&amp;family=Libre+Caslon+Text:wght@400;700&amp;family=Caveat:wght@700&amp;family=Permanent+Marker&amp;family=Rubik:wght@400;500&amp;family=Architects+Daughter&amp;family=Sacramento&amp;family=Crimson+Pro:wght@400;600&amp;family=Bebas+Neue&amp;family=DM+Sans:wght@400;500&amp;family=Barlow+Condensed:wght@700&amp;family=Anton&amp;family=Epilogue:wght@400;600&amp;family=League+Gothic&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rozha+One&amp;family=Mukta:wght@400;600&amp;family=Anek+Devanagari:wght@700&amp;family=Hind:wght@400;600&amp;family=Tiro+Devanagari+Hindi&amp;family=Noto+Sans+Devanagari:wght@400;600&amp;family=Galada&amp;family=Hind+Siliguri:wght@400;600&amp;family=Anek+Tamil:wght@700&amp;family=Mukta+Malar:wght@400;600&amp;family=Ramabhadra&amp;family=Mandali&amp;family=Rasa:wght@700&amp;family=Hind+Vadodara:wght@400;600&amp;family=Anek+Gurmukhi:wght@700&amp;family=Mukta+Mahee:wght@400;600&amp;family=Anek+Kannada:wght@700&amp;family=Noto+Sans+Kannada:wght@400;600&amp;family=Anek+Malayalam:wght@700&amp;family=Manjari:wght@400;700&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Odia:wght@700&amp;family=Noto+Sans+Oriya:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=zodiak@400,700&amp;display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500&amp;display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@600,700&amp;display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500&amp;display=swap">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:14px/1.45 system-ui,sans-serif;background:#e9e9e7;color:#171717;padding:32px 24px}
+header,section{max-width:1560px;margin:0 auto}
+h1{font-size:24px}
+h2{font-size:18px;margin:32px 0 12px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(264px,100%),1fr))}
+figure{display:flex;flex-direction:column;background:#fff;border-radius:8px;overflow:hidden;min-width:0}
+.screen{flex:1;background:var(--bg);color:var(--ink);padding:24px;min-height:232px;display:flex;flex-direction:column;gap:12px;font-family:var(--t),sans-serif}
+.head{font-family:var(--d),serif;font-size:32px;overflow-wrap:break-word;font-synthesis:none}
+.sub{font-size:16px;color:var(--muted)}
+.row{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;border-top:1px solid var(--line)}
+.btn{background:var(--accent);color:var(--on);padding:8px 16px;border-radius:6px;font-size:14px}
+.meta{font-family:var(--m),monospace;font-size:13px;color:var(--muted);white-space:nowrap}
+figcaption{display:flex;flex-direction:column;gap:2px;padding:12px 16px 16px}
+figcaption span{color:#5c5c5c;font-size:12px}
+</style>
+</head>
+<body>
+<header><h1>57 font styles</h1><p>Pick by eye, then tell your agent the name, for example "use the Neighbourhood style". Fonts load from Google Fonts and Fontshare, so this page needs internet.</p></header>
+<section><h2>Editorial</h2><div class="grid">
+<figure>
+<div class="screen" style="--bg:#FAF7F0;--surface:#FFFFFF;--ink:#1C1A17;--muted:#625C52;--line:#E5DFD2;--accent:#A33B20;--on:#FFFFFF;--d:'Newsreader';--t:'Libre Franklin';--m:'Libre Franklin'">
+<p class="head" style="font-weight:700;letter-spacing:-0.01em;line-height:1.08">What changed in your city this week</p>
+<p class="sub" style="line-height:1.55">Five stories, read and checked. Out every Friday.</p>
+<div class="row"><span class="btn" style="font-weight:600">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Broadsheet</b><span>Newsreader + Libre Franklin</span><span>news, newsletters, research notes</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#FAF7F0;--surface:#FFFFFF;--ink:#1C1A17;--muted:#625C52;--line:#E5DFD2;--accent:#A33B20;--on:#FFFFFF;--d:'Literata';--t:'Figtree';--m:'Figtree'">
+<p class="head" style="font-weight:600;letter-spacing:-0.01em;line-height:1.12">Learn to cook one region at a time</p>
+<p class="sub" style="line-height:1.65">Short chapters you can finish on the train.</p>
+<div class="row"><span class="btn" style="font-weight:600">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Long Read</b><span>Literata + Figtree</span><span>blogs, courses, documentation with prose</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#EEF4F7;--surface:#FFFFFF;--ink:#0E2430;--muted:#4A626F;--line:#CFDEE6;--accent:#0B6478;--on:#FFFFFF;--d:'Source Serif 4';--t:'Source Sans 3';--m:'Source Code Pro'">
+<p class="head" style="font-weight:600;letter-spacing:-0.005em;line-height:1.15">Every citation, traced to its page</p>
+<p class="sub" style="line-height:1.6">Upload a draft and see which claims have a source.</p>
+<div class="row"><span class="btn" style="font-weight:600">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Journal</b><span>Source Serif 4 + Source Sans 3 + Source Code Pro</span><span>academic tools, knowledge bases, publishing</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#FFFFFF;--surface:#F4F4F2;--ink:#0A0A0A;--muted:#4D4D4D;--line:#0A0A0A;--accent:#C62800;--on:#FFFFFF;--d:'Bodoni Moda';--t:'Hanken Grotesk';--m:'Hanken Grotesk'">
+<p class="head" style="font-weight:700;letter-spacing:-0.015em;line-height:1.04">The people who dress the city</p>
+<p class="sub" style="line-height:1.5">Twelve tailors, one long weekend.</p>
+<div class="row"><span class="btn" style="font-weight:600">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Cover Story</b><span>Bodoni Moda + Hanken Grotesk</span><span>fashion media, culture sites, portfolios</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#FBF1EA;--surface:#FFFBF8;--ink:#33201A;--muted:#75574C;--line:#EFD9CC;--accent:#B4451F;--on:#FFFFFF;--d:'Young Serif';--t:'Karla';--m:'Karla'">
+<p class="head" style="font-weight:400;letter-spacing:-0.01em;line-height:1.12">Books we would lend a friend</p>
+<p class="sub" style="line-height:1.55">A new shelf on the first of the month.</p>
+<div class="row"><span class="btn" style="font-weight:700">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Small Press</b><span>Young Serif + Karla</span><span>independent bookshops, zines, author sites</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#F6F2EA;--surface:#FCFAF5;--ink:#1E1B16;--muted:#655E50;--line:#DDD5C4;--accent:#6E5423;--on:#FFFFFF;--d:'Instrument Serif';--t:'Instrument Sans';--m:'Instrument Sans'">
+<p class="head" style="font-weight:400;letter-spacing:-0.01em;line-height:1.04">Notes from a studio of two</p>
+<p class="sub" style="line-height:1.55">We design one thing at a time and write down why.</p>
+<div class="row"><span class="btn" style="font-weight:600">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Quiet Column</b><span>Instrument Serif + Instrument Sans</span><span>personal sites, studios, essays</span></figcaption>
+</figure>
+</div></section>
+<section><h2>Technical</h2><div class="grid">
+<figure>
+<div class="screen" style="--bg:#FAFAFA;--surface:#FFFFFF;--ink:#171717;--muted:#5C5C5C;--line:#E4E4E4;--accent:#1F4FD8;--on:#FFFFFF;--d:'IBM Plex Sans Condensed';--t:'IBM Plex Sans';--m:'IBM Plex Mono'">
+<p class="head" style="font-weight:600;letter-spacing:-0.005em;line-height:1.15">Sensor fleet, last 24 hours</p>
+<p class="sub" style="line-height:1.5">312 reporting, 4 quiet for more than an hour.</p>
+<div class="row"><span class="btn" style="font-weight:500">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Datasheet</b><span>IBM Plex Sans Condensed + IBM Plex Sans + IBM Plex Mono</span><span>hardware, industrial, data tables</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#111315;--surface:#1A1D21;--ink:#ECEDEE;--muted:#A0A6AD;--line:#2C3137;--accent:#7FD1B9;--on:#0B1F19;--d:'Red Hat Display';--t:'Red Hat Text';--m:'Red Hat Mono'">
+<p class="head" style="font-weight:700;letter-spacing:-0.015em;line-height:1.12">Deploys that explain themselves</p>
+<p class="sub" style="line-height:1.55">Each release shows what changed and what it broke.</p>
+<div class="row"><span class="btn" style="font-weight:500">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Console</b><span>Red Hat Display + Red Hat Text + Red Hat Mono</span><span>developer tools, APIs, infra</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#EEF4F7;--surface:#FFFFFF;--ink:#0E2430;--muted:#4A626F;--line:#CFDEE6;--accent:#0B6478;--on:#FFFFFF;--d:'Overpass';--t:'Overpass';--m:'Overpass Mono'">
+<p class="head" style="font-weight:700;letter-spacing:-0.01em;line-height:1.15">Survey points, synced from the site</p>
+<p class="sub" style="line-height:1.55">Works offline and uploads when you are back.</p>
+<div class="row"><span class="btn" style="font-weight:600">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Drafting Table</b><span>Overpass + Overpass Mono</span><span>maps, architecture, field work</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#FAF7F0;--surface:#FFFFFF;--ink:#1C1A17;--muted:#625C52;--line:#E5DFD2;--accent:#A33B20;--on:#FFFFFF;--d:'STIX Two Text';--t:'Public Sans';--m:'Fira Code'">
+<p class="head" style="font-weight:600;letter-spacing:0em;line-height:1.18">Run 48 is within tolerance</p>
+<p class="sub" style="line-height:1.6">Compare it with run 41 or export the raw values.</p>
+<div class="row"><span class="btn" style="font-weight:600">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Research Desk</b><span>STIX Two Text + Public Sans + Fira Code</span><span>science apps, maths, lab notebooks</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#111315;--surface:#1A1D21;--ink:#ECEDEE;--muted:#A0A6AD;--line:#2C3137;--accent:#7FD1B9;--on:#0B1F19;--d:'Archivo';--t:'Archivo';--m:'Martian Mono'">
+<p class="head" style="font-weight:800;letter-spacing:-0.015em;line-height:1.1">Three routes are running late</p>
+<p class="sub" style="line-height:1.45">Dispatch has been told. Next update in 6 minutes.</p>
+<div class="row"><span class="btn" style="font-weight:500">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Ops Board</b><span>Archivo + Martian Mono</span><span>monitoring, logistics, live boards</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#EEF4F7;--surface:#FFFFFF;--ink:#0E2430;--muted:#4A626F;--line:#CFDEE6;--accent:#0B6478;--on:#FFFFFF;--d:'Public Sans';--t:'Public Sans';--m:'Public Sans'">
+<p class="head" style="font-weight:700;letter-spacing:-0.01em;line-height:1.2">Renew your parking permit</p>
+<p class="sub" style="line-height:1.6">Takes about four minutes. Have your plate number ready.</p>
+<div class="row"><span class="btn" style="font-weight:600">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Civic</b><span>Public Sans</span><span>government, forms, public services</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#FAFAFA;--surface:#FFFFFF;--ink:#171717;--muted:#5C5C5C;--line:#E4E4E4;--accent:#1F4FD8;--on:#FFFFFF;--d:'Atkinson Hyperlegible Next';--t:'Atkinson Hyperlegible Next';--m:'Atkinson Hyperlegible Mono'">
+<p class="head" style="font-weight:700;letter-spacing:0em;line-height:1.2">Your next dose is at 8 pm</p>
+<p class="sub" style="line-height:1.6">Two tablets after food. Tap when taken.</p>
+<div class="row"><span class="btn" style="font-weight:600">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Legible First</b><span>Atkinson Hyperlegible Next + Atkinson Hyperlegible Mono</span><span>accessibility led products, health records, seniors</span></figcaption>
+</figure>
+</div></section>
+<section><h2>Warm</h2><div class="grid">
+<figure>
+<div class="screen" style="--bg:#FBF1EA;--surface:#FFFBF8;--ink:#33201A;--muted:#75574C;--line:#EFD9CC;--accent:#B4451F;--on:#FFFFFF;--d:'Fraunces';--t:'Nunito Sans';--m:'Nunito Sans'">
+<p class="head" style="font-weight:600;letter-spacing:-0.01em;line-height:1.1">Bread is out at seven</p>
+<p class="sub" style="line-height:1.55">Order tonight, pick it up warm tomorrow.</p>
+<div class="row"><span class="btn" style="font-weight:700">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Neighbourhood</b><span>Fraunces + Nunito Sans</span><span>local business, cafes, markets</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#FBF1EA;--surface:#FFFBF8;--ink:#33201A;--muted:#75574C;--line:#EFD9CC;--accent:#B4451F;--on:#FFFFFF;--d:'Gloock';--t:'Mulish';--m:'Mulish'">
+<p class="head" style="font-weight:400;letter-spacing:-0.01em;line-height:1.12">Dinner for four, sorted</p>
+<p class="sub" style="line-height:1.55">Pick three meals and we write the shopping list.</p>
+<div class="row"><span class="btn" style="font-weight:700">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Kitchen Table</b><span>Gloock + Mulish</span><span>recipes, family apps, home services</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#FFF6D8;--surface:#FFFDF4;--ink:#221C0A;--muted:#665A31;--line:#EEDF9F;--accent:#5B2BD9;--on:#FFFFFF;--d:'Bricolage Grotesque';--t:'Onest';--m:'Onest'">
+<p class="head" style="font-weight:700;letter-spacing:-0.025em;line-height:1.05">Come build the garden with us</p>
+<p class="sub" style="line-height:1.5">Saturday, 9 am. Tools and tea provided.</p>
+<div class="row"><span class="btn" style="font-weight:500">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Open Door</b><span>Bricolage Grotesque + Onest</span><span>communities, events, non profits</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#F2F5EF;--surface:#FFFFFF;--ink:#1D2A21;--muted:#54634F;--line:#D8E0D1;--accent:#2F6B45;--on:#FFFFFF;--d:'Petrona';--t:'Alegreya Sans';--m:'Alegreya Sans'">
+<p class="head" style="font-weight:700;letter-spacing:-0.01em;line-height:1.12">Write three lines before bed</p>
+<p class="sub" style="line-height:1.55">Private by default. Nobody reads it but you.</p>
+<div class="row"><span class="btn" style="font-weight:700">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Paperback</b><span>Petrona + Alegreya Sans</span><span>reading clubs, journaling, therapy</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#F2F5EF;--surface:#FFFFFF;--ink:#1D2A21;--muted:#54634F;--line:#D8E0D1;--accent:#2F6B45;--on:#FFFFFF;--d:'Lora';--t:'Figtree';--m:'Figtree'">
+<p class="head" style="font-weight:600;letter-spacing:-0.01em;line-height:1.18">Physio visits without the waiting room</p>
+<p class="sub" style="line-height:1.6">Book a slot and get your plan the same day.</p>
+<div class="row"><span class="btn" style="font-weight:600">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Good Care</b><span>Lora + Figtree</span><span>clinics, wellness, coaching</span></figcaption>
+</figure>
+</div></section>
+<section><h2>Playful</h2><div class="grid">
+<figure>
+<div class="screen" style="--bg:#FFF6D8;--surface:#FFFDF4;--ink:#221C0A;--muted:#665A31;--line:#EEDF9F;--accent:#5B2BD9;--on:#FFFFFF;--d:'Baloo 2';--t:'Nunito';--m:'Nunito'">
+<p class="head" style="font-weight:800;letter-spacing:0em;line-height:1.08">Feed Biscuit before he notices</p>
+<p class="sub" style="line-height:1.55">A tiny reminder for every pet in the house.</p>
+<div class="row"><span class="btn" style="font-weight:700">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Toybox</b><span>Baloo 2 + Nunito</span><span>children's apps, pet care</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#1D1420;--surface:#291D2D;--ink:#F4ECF3;--muted:#BBA9BA;--line:#43324A;--accent:#F0A868;--on:#2A1505;--d:'Lilita One';--t:'Quicksand';--m:'Quicksand'">
+<p class="head" style="font-weight:400;letter-spacing:0em;line-height:1.08">Make your friends jealous</p>
+<p class="sub" style="line-height:1.5">Die cut stickers from any photo, shipped in a week.</p>
+<div class="row"><span class="btn" style="font-weight:700">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Sticker Sheet</b><span>Lilita One + Quicksand</span><span>snack brands, creator merch, party apps</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#1D1420;--surface:#291D2D;--ink:#F4ECF3;--muted:#BBA9BA;--line:#43324A;--accent:#F0A868;--on:#2A1505;--d:'Unbounded';--t:'Onest';--m:'Onest'">
+<p class="head" style="font-weight:700;letter-spacing:-0.02em;line-height:1.15">Trivia, loud and live</p>
+<p class="sub" style="line-height:1.5">Join with a code. No account needed.</p>
+<div class="row"><span class="btn" style="font-weight:500">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Game Night</b><span>Unbounded + Onest</span><span>games, quizzes, social apps</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#FFF6D8;--surface:#FFFDF4;--ink:#221C0A;--muted:#665A31;--line:#EEDF9F;--accent:#5B2BD9;--on:#FFFFFF;--d:'Fredoka';--t:'Lexend';--m:'Lexend'">
+<p class="head" style="font-weight:600;letter-spacing:0em;line-height:1.15">Ten words today</p>
+<p class="sub" style="line-height:1.6">Spell them, say them, keep your streak.</p>
+<div class="row"><span class="btn" style="font-weight:500">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Classroom</b><span>Fredoka + Lexend</span><span>education, habit trackers, early readers</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#FAF7F0;--surface:#FFFFFF;--ink:#1C1A17;--muted:#625C52;--line:#E5DFD2;--accent:#A33B20;--on:#FFFFFF;--d:'Shantell Sans';--t:'Shantell Sans';--m:'Shantell Sans'">
+<p class="head" style="font-weight:700;letter-spacing:0em;line-height:1.15">Scribble now, tidy later</p>
+<p class="sub" style="line-height:1.55">A board that keeps your messy first draft.</p>
+<div class="row"><span class="btn" style="font-weight:400">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Doodle Pad</b><span>Shantell Sans</span><span>whiteboards, idea tools, hobby apps</span></figcaption>
+</figure>
+</div></section>
+<section><h2>Luxury</h2><div class="grid">
+<figure>
+<div class="screen" style="--bg:#F6F2EA;--surface:#FCFAF5;--ink:#1E1B16;--muted:#655E50;--line:#DDD5C4;--accent:#6E5423;--on:#FFFFFF;--d:'Cormorant Garamond';--t:'Jost';--m:'Jost'">
+<p class="head" style="font-weight:600;letter-spacing:0em;line-height:1.05">A scent made for late evenings</p>
+<p class="sub" style="line-height:1.6">Blended in small batches. Sent in linen.</p>
+<div class="row"><span class="btn" style="font-weight:400">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Maison</b><span>Cormorant Garamond + Jost</span><span>fashion, fragrance, fine dining</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#F6F2EA;--surface:#FCFAF5;--ink:#1E1B16;--muted:#655E50;--line:#DDD5C4;--accent:#6E5423;--on:#FFFFFF;--d:'Italiana';--t:'Tenor Sans';--m:'Tenor Sans'">
+<p class="head" style="font-weight:400;letter-spacing:0.01em;line-height:1.1">Rooms that stay calm</p>
+<p class="sub" style="line-height:1.65">Full home design, two projects a season.</p>
+<div class="row"><span class="btn" style="font-weight:400">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Atelier</b><span>Italiana + Tenor Sans</span><span>interiors, bridal, beauty studios</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#EEF4F7;--surface:#FFFFFF;--ink:#0E2430;--muted:#4A626F;--line:#CFDEE6;--accent:#0B6478;--on:#FFFFFF;--d:'Marcellus';--t:'Karla';--m:'Karla'">
+<p class="head" style="font-weight:400;letter-spacing:0.01em;line-height:1.14">Eight rooms above the lake</p>
+<p class="sub" style="line-height:1.6">Breakfast on the terrace from April.</p>
+<div class="row"><span class="btn" style="font-weight:700">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Grand Hotel</b><span>Marcellus + Karla</span><span>hotels, travel, real estate</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#F6F2EA;--surface:#FCFAF5;--ink:#1E1B16;--muted:#655E50;--line:#DDD5C4;--accent:#6E5423;--on:#FFFFFF;--d:'Cinzel';--t:'Raleway';--m:'Raleway'">
+<p class="head" style="font-weight:600;letter-spacing:0.03em;line-height:1.15">Hallmarked by hand</p>
+<p class="sub" style="line-height:1.6">Each ring carries its maker and its year.</p>
+<div class="row"><span class="btn" style="font-weight:600">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Engraved</b><span>Cinzel + Raleway</span><span>jewellery, awards, heritage brands</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#F6F2EA;--surface:#FCFAF5;--ink:#1E1B16;--muted:#655E50;--line:#DDD5C4;--accent:#6E5423;--on:#FFFFFF;--d:'Zodiak';--t:'General Sans';--m:'General Sans'">
+<p class="head" style="font-weight:700;letter-spacing:-0.015em;line-height:1.08">Buildings worth a second look</p>
+<p class="sub" style="line-height:1.55">A private tour of homes built before 1970.</p>
+<div class="row"><span class="btn" style="font-weight:500">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Modern Salon</b><span>Zodiak + General Sans</span><span>galleries, premium services, architecture</span></figcaption>
+</figure>
+</div></section>
+<section><h2>Brutalist</h2><div class="grid">
+<figure>
+<div class="screen" style="--bg:#FFFFFF;--surface:#F4F4F2;--ink:#0A0A0A;--muted:#4D4D4D;--line:#0A0A0A;--accent:#C62800;--on:#FFFFFF;--d:'Archivo Black';--t:'Archivo';--m:'Space Mono'">
+<p class="head" style="font-weight:400;letter-spacing:-0.02em;line-height:1">No templates. No fluff.</p>
+<p class="sub" style="line-height:1.45">We ship one site a month. Yours could be next.</p>
+<div class="row"><span class="btn" style="font-weight:600">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Raw Block</b><span>Archivo Black + Archivo + Space Mono</span><span>design studios, launch pages, merch</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#FFFFFF;--surface:#F4F4F2;--ink:#0A0A0A;--muted:#4D4D4D;--line:#0A0A0A;--accent:#C62800;--on:#FFFFFF;--d:'Syne';--t:'Manrope';--m:'Manrope'">
+<p class="head" style="font-weight:800;letter-spacing:-0.02em;line-height:1.05">Sound in a car park</p>
+<p class="sub" style="line-height:1.5">Level 4. Bring ears.</p>
+<div class="row"><span class="btn" style="font-weight:600">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Concrete</b><span>Syne + Manrope</span><span>art events, agencies, music</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#111315;--surface:#1A1D21;--ink:#ECEDEE;--muted:#A0A6AD;--line:#2C3137;--accent:#7FD1B9;--on:#0B1F19;--d:'Major Mono Display';--t:'Courier Prime';--m:'Courier Prime'">
+<p class="head" style="font-weight:400;letter-spacing:-0.03em;line-height:1.2">signal lost</p>
+<p class="sub" style="line-height:1.55">Leave your address and we will find you.</p>
+<div class="row"><span class="btn" style="font-weight:700">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Wire Room</b><span>Major Mono Display + Courier Prime</span><span>net art, crypto culture, experimental sites</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#10120B;--surface:#1A1D12;--ink:#F3F6E8;--muted:#A9B093;--line:#32371F;--accent:#C6F24E;--on:#14180A;--d:'Clash Display';--t:'Satoshi';--m:'Satoshi'">
+<p class="head" style="font-weight:700;letter-spacing:-0.02em;line-height:1.02">Drop 09 is live</p>
+<p class="sub" style="line-height:1.5">Sixty pieces. No restock.</p>
+<div class="row"><span class="btn" style="font-weight:500">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Loud Grotesk</b><span>Clash Display + Satoshi</span><span>launches, creator tools, streetwear</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#FFFFFF;--surface:#F4F4F2;--ink:#0A0A0A;--muted:#4D4D4D;--line:#0A0A0A;--accent:#C62800;--on:#FFFFFF;--d:'Big Shoulders Stencil';--t:'Barlow';--m:'Barlow'">
+<p class="head" style="font-weight:800;letter-spacing:0.01em;line-height:1">Rent the whole workshop</p>
+<p class="sub" style="line-height:1.45">Saws, lathes and a bench, by the hour.</p>
+<div class="row"><span class="btn" style="font-weight:600">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Stencil Yard</b><span>Big Shoulders Stencil + Barlow</span><span>workshops, gyms, construction, gear</span></figcaption>
+</figure>
+</div></section>
+<section><h2>Retro</h2><div class="grid">
+<figure>
+<div class="screen" style="--bg:#F1E4C9;--surface:#F8EFDB;--ink:#2B1D10;--muted:#66523A;--line:#D8C39A;--accent:#9C2F14;--on:#FFF5E4;--d:'Shrikhand';--t:'Cabin';--m:'Cabin'">
+<p class="head" style="font-weight:400;letter-spacing:0em;line-height:1.1">Good grooves, fair prices</p>
+<p class="sub" style="line-height:1.55">Used vinyl, cleaned and graded.</p>
+<div class="row"><span class="btn" style="font-weight:600">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Seventies</b><span>Shrikhand + Cabin</span><span>record shops, food trucks, festivals</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#1D1420;--surface:#291D2D;--ink:#F4ECF3;--muted:#BBA9BA;--line:#43324A;--accent:#F0A868;--on:#2A1505;--d:'Limelight';--t:'Josefin Sans';--m:'Josefin Sans'">
+<p class="head" style="font-weight:400;letter-spacing:0.01em;line-height:1.12">Late show tonight</p>
+<p class="sub" style="line-height:1.55">Doors at nine. Twenty seats.</p>
+<div class="row"><span class="btn" style="font-weight:600">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Marquee</b><span>Limelight + Josefin Sans</span><span>cinemas, theatres, cocktail bars</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#111315;--surface:#1A1D21;--ink:#ECEDEE;--muted:#A0A6AD;--line:#2C3137;--accent:#7FD1B9;--on:#0B1F19;--d:'Pixelify Sans';--t:'Space Mono';--m:'Space Mono'">
+<p class="head" style="font-weight:600;letter-spacing:0em;line-height:1.1">Press start to deploy</p>
+<p class="sub" style="line-height:1.55">A tiny CI game for bored teams.</p>
+<div class="row"><span class="btn" style="font-weight:700">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Pixel Cart</b><span>Pixelify Sans + Space Mono</span><span>indie games, retro tools, hack nights</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#F1E4C9;--surface:#F8EFDB;--ink:#2B1D10;--muted:#66523A;--line:#D8C39A;--accent:#9C2F14;--on:#FFF5E4;--d:'Special Elite';--t:'Courier Prime';--m:'Courier Prime'">
+<p class="head" style="font-weight:400;letter-spacing:0em;line-height:1.2">Case file 17 is open</p>
+<p class="sub" style="line-height:1.6">Three witnesses. One of them is lying.</p>
+<div class="row"><span class="btn" style="font-weight:700">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Typed Memo</b><span>Special Elite + Courier Prime</span><span>detective games, archives, letters</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#F1E4C9;--surface:#F8EFDB;--ink:#2B1D10;--muted:#66523A;--line:#D8C39A;--accent:#9C2F14;--on:#FFF5E4;--d:'Yellowtail';--t:'Libre Caslon Text';--m:'Libre Caslon Text'">
+<p class="head" style="font-weight:400;letter-spacing:0em;line-height:1.15">Fresh since morning</p>
+<p class="sub" style="line-height:1.6">Cuts, shaves and a chat. Walk in.</p>
+<div class="row"><span class="btn" style="font-weight:700">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Corner Shop</b><span>Yellowtail + Libre Caslon Text</span><span>barbers, bakeries, diners</span></figcaption>
+</figure>
+</div></section>
+<section><h2>Handwritten accents</h2><div class="grid">
+<figure>
+<div class="screen" style="--bg:#FAF7F0;--surface:#FFFFFF;--ink:#1C1A17;--muted:#625C52;--line:#E5DFD2;--accent:#A33B20;--on:#FFFFFF;--d:'Caveat';--t:'Source Sans 3';--m:'Source Sans 3'">
+<p class="head" style="font-weight:700;letter-spacing:0em;line-height:1">this part matters</p>
+<p class="sub" style="line-height:1.6">Use the hand face for one note. Everything else stays plain.</p>
+<div class="row"><span class="btn" style="font-weight:600">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Margin Notes</b><span>Caveat + Source Sans 3</span><span>one annotation on top of a sober layout: courses, portfolios</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#10120B;--surface:#1A1D12;--ink:#F3F6E8;--muted:#A9B093;--line:#32371F;--accent:#C6F24E;--on:#14180A;--d:'Permanent Marker';--t:'Rubik';--m:'Rubik'">
+<p class="head" style="font-weight:400;letter-spacing:0em;line-height:1.2">Day 14. Still going.</p>
+<p class="sub" style="line-height:1.5">Your group has not missed a morning yet.</p>
+<div class="row"><span class="btn" style="font-weight:500">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Marker Pen</b><span>Permanent Marker + Rubik</span><span>fitness challenges, stickers, student apps</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#EEF4F7;--surface:#FFFFFF;--ink:#0E2430;--muted:#4A626F;--line:#CFDEE6;--accent:#0B6478;--on:#FFFFFF;--d:'Architects Daughter';--t:'Karla';--m:'Karla'">
+<p class="head" style="font-weight:400;letter-spacing:0em;line-height:1.2">Plan the shed first</p>
+<p class="sub" style="line-height:1.55">Drag the walls, get the cut list.</p>
+<div class="row"><span class="btn" style="font-weight:700">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Site Sketch</b><span>Architects Daughter + Karla</span><span>planning tools, early wireframes, craft kits</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#FBF1EA;--surface:#FFFBF8;--ink:#33201A;--muted:#75574C;--line:#EFD9CC;--accent:#B4451F;--on:#FFFFFF;--d:'Sacramento';--t:'Crimson Pro';--m:'Crimson Pro'">
+<p class="head" style="font-weight:400;letter-spacing:0em;line-height:1">with all my heart</p>
+<p class="sub" style="line-height:1.55">Send flowers with a note that sounds like you.</p>
+<div class="row"><span class="btn" style="font-weight:600">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Love Letter</b><span>Sacramento + Crimson Pro</span><span>weddings, gifts, florists</span></figcaption>
+</figure>
+</div></section>
+<section><h2>Condensed poster</h2><div class="grid">
+<figure>
+<div class="screen" style="--bg:#1D1420;--surface:#291D2D;--ink:#F4ECF3;--muted:#BBA9BA;--line:#43324A;--accent:#F0A868;--on:#2A1505;--d:'Bebas Neue';--t:'DM Sans';--m:'DM Sans'">
+<p class="head" style="font-weight:400;letter-spacing:0.01em;line-height:0.95">Friday night, rooftop</p>
+<p class="sub" style="line-height:1.5">Four bands, one ticket.</p>
+<div class="row"><span class="btn" style="font-weight:500">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Gig Poster</b><span>Bebas Neue + DM Sans</span><span>events, trailers, merch</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#10120B;--surface:#1A1D12;--ink:#F3F6E8;--muted:#A9B093;--line:#32371F;--accent:#C6F24E;--on:#14180A;--d:'Barlow Condensed';--t:'Barlow';--m:'Barlow'">
+<p class="head" style="font-weight:700;letter-spacing:0em;line-height:1">Personal best by 12 seconds</p>
+<p class="sub" style="line-height:1.5">Splits for every kilometre below.</p>
+<div class="row"><span class="btn" style="font-weight:500">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Scoreboard</b><span>Barlow Condensed + Barlow</span><span>sport, fitness, live stats</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#FFFFFF;--surface:#F4F4F2;--ink:#0A0A0A;--muted:#4D4D4D;--line:#0A0A0A;--accent:#C62800;--on:#FFFFFF;--d:'Anton';--t:'Epilogue';--m:'Epilogue'">
+<p class="head" style="font-weight:400;letter-spacing:0.005em;line-height:1.02">Stop guessing your prices</p>
+<p class="sub" style="line-height:1.5">A calculator built from real invoices.</p>
+<div class="row"><span class="btn" style="font-weight:600">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Tall Headline</b><span>Anton + Epilogue</span><span>video creators, news promos, campaigns</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#F1E4C9;--surface:#F8EFDB;--ink:#2B1D10;--muted:#66523A;--line:#D8C39A;--accent:#9C2F14;--on:#FFF5E4;--d:'League Gothic';--t:'Libre Caslon Text';--m:'Libre Caslon Text'">
+<p class="head" style="font-weight:400;letter-spacing:0.005em;line-height:0.98">The night train returns</p>
+<p class="sub" style="line-height:1.6">Sleeper berths on sale from Monday.</p>
+<div class="row"><span class="btn" style="font-weight:700">Get started</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Rail Timetable</b><span>League Gothic + Libre Caslon Text</span><span>museums, city guides, long features</span></figcaption>
+</figure>
+</div></section>
+<section><h2>Indian scripts</h2><div class="grid">
+<figure>
+<div class="screen" style="--bg:#FBF1EA;--surface:#FFFBF8;--ink:#33201A;--muted:#75574C;--line:#EFD9CC;--accent:#B4451F;--on:#FFFFFF;--d:'Rozha One';--t:'Mukta';--m:'Mukta'" lang="hi">
+<p class="head" style="font-weight:400;letter-spacing:0;line-height:1.3">आज का काम, आज ही</p>
+<p class="sub" style="line-height:1.6">अपनी दुकान का हिसाब एक जगह रखें।</p>
+<div class="row"><span class="btn" style="font-weight:600">आज</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Devanagari Poster</b><span>Rozha One + Mukta</span><span>Hindi or Marathi campaigns, festivals, food</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#FAFAFA;--surface:#FFFFFF;--ink:#171717;--muted:#5C5C5C;--line:#E4E4E4;--accent:#1F4FD8;--on:#FFFFFF;--d:'Anek Devanagari';--t:'Hind';--m:'Hind'" lang="hi">
+<p class="head" style="font-weight:700;letter-spacing:0;line-height:1.35">आज का काम, आज ही</p>
+<p class="sub" style="line-height:1.6">अपनी दुकान का हिसाब एक जगह रखें।</p>
+<div class="row"><span class="btn" style="font-weight:600">आज</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Devanagari Product</b><span>Anek Devanagari + Hind</span><span>Hindi or Marathi apps, billing, delivery</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#FAF7F0;--surface:#FFFFFF;--ink:#1C1A17;--muted:#625C52;--line:#E5DFD2;--accent:#A33B20;--on:#FFFFFF;--d:'Tiro Devanagari Hindi';--t:'Noto Sans Devanagari';--m:'Noto Sans Devanagari'" lang="hi">
+<p class="head" style="font-weight:400;letter-spacing:0;line-height:1.4">आज का काम, आज ही</p>
+<p class="sub" style="line-height:1.7">अपनी दुकान का हिसाब एक जगह रखें।</p>
+<div class="row"><span class="btn" style="font-weight:600">आज</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Devanagari Book</b><span>Tiro Devanagari Hindi + Noto Sans Devanagari</span><span>literature, education, heritage</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#FBF1EA;--surface:#FFFBF8;--ink:#33201A;--muted:#75574C;--line:#EFD9CC;--accent:#B4451F;--on:#FFFFFF;--d:'Galada';--t:'Hind Siliguri';--m:'Hind Siliguri'" lang="bn">
+<p class="head" style="font-weight:400;letter-spacing:0;line-height:1.4">আজকের কাজ আজই</p>
+<p class="sub" style="line-height:1.65">আপনার দোকানের হিসাব এক জায়গায় রাখুন।</p>
+<div class="row"><span class="btn" style="font-weight:600">আজকের</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Bengali</b><span>Galada + Hind Siliguri</span><span>Bengali food, culture, local shops</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#F2F5EF;--surface:#FFFFFF;--ink:#1D2A21;--muted:#54634F;--line:#D8E0D1;--accent:#2F6B45;--on:#FFFFFF;--d:'Anek Tamil';--t:'Mukta Malar';--m:'Mukta Malar'" lang="ta">
+<p class="head" style="font-weight:700;letter-spacing:0;line-height:1.4">இன்றைய வேலை இன்றே</p>
+<p class="sub" style="line-height:1.7">உங்கள் கடைக் கணக்கை ஒரே இடத்தில் வையுங்கள்.</p>
+<div class="row"><span class="btn" style="font-weight:600">இன்றைய</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Tamil</b><span>Anek Tamil + Mukta Malar</span><span>Tamil apps, learning, commerce</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#EEF4F7;--surface:#FFFFFF;--ink:#0E2430;--muted:#4A626F;--line:#CFDEE6;--accent:#0B6478;--on:#FFFFFF;--d:'Ramabhadra';--t:'Mandali';--m:'Mandali'" lang="te">
+<p class="head" style="font-weight:400;letter-spacing:0;line-height:1.45">నేటి పని నేడే</p>
+<p class="sub" style="line-height:1.7">మీ దుకాణం లెక్కలు ఒకే చోట ఉంచండి.</p>
+<div class="row"><span class="btn" style="font-weight:400">నేటి</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Telugu</b><span>Ramabhadra + Mandali</span><span>Telugu campaigns, local services</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#F6F2EA;--surface:#FCFAF5;--ink:#1E1B16;--muted:#655E50;--line:#DDD5C4;--accent:#6E5423;--on:#FFFFFF;--d:'Rasa';--t:'Hind Vadodara';--m:'Hind Vadodara'" lang="gu">
+<p class="head" style="font-weight:700;letter-spacing:0;line-height:1.35">આજનું કામ આજે જ</p>
+<p class="sub" style="line-height:1.65">તમારી દુકાનનો હિસાબ એક જગ્યાએ રાખો.</p>
+<div class="row"><span class="btn" style="font-weight:600">આજનું</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Gujarati</b><span>Rasa + Hind Vadodara</span><span>Gujarati business, ledgers, news</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#FFF6D8;--surface:#FFFDF4;--ink:#221C0A;--muted:#665A31;--line:#EEDF9F;--accent:#5B2BD9;--on:#FFFFFF;--d:'Anek Gurmukhi';--t:'Mukta Mahee';--m:'Mukta Mahee'" lang="pa">
+<p class="head" style="font-weight:700;letter-spacing:0;line-height:1.4">ਅੱਜ ਦਾ ਕੰਮ ਅੱਜ ਹੀ</p>
+<p class="sub" style="line-height:1.65">ਆਪਣੀ ਦੁਕਾਨ ਦਾ ਹਿਸਾਬ ਇੱਕ ਥਾਂ ਰੱਖੋ।</p>
+<div class="row"><span class="btn" style="font-weight:600">ਅੱਜ</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Gurmukhi</b><span>Anek Gurmukhi + Mukta Mahee</span><span>Punjabi apps, community, farming</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#EEF4F7;--surface:#FFFFFF;--ink:#0E2430;--muted:#4A626F;--line:#CFDEE6;--accent:#0B6478;--on:#FFFFFF;--d:'Anek Kannada';--t:'Noto Sans Kannada';--m:'Noto Sans Kannada'" lang="kn">
+<p class="head" style="font-weight:700;letter-spacing:0;line-height:1.4">ಇಂದಿನ ಕೆಲಸ ಇಂದೇ</p>
+<p class="sub" style="line-height:1.7">ನಿಮ್ಮ ಅಂಗಡಿಯ ಲೆಕ್ಕವನ್ನು ಒಂದೇ ಕಡೆ ಇಡಿ.</p>
+<div class="row"><span class="btn" style="font-weight:600">ಇಂದಿನ</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Kannada</b><span>Anek Kannada + Noto Sans Kannada</span><span>Kannada apps, civic, transport</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#F2F5EF;--surface:#FFFFFF;--ink:#1D2A21;--muted:#54634F;--line:#D8E0D1;--accent:#2F6B45;--on:#FFFFFF;--d:'Anek Malayalam';--t:'Manjari';--m:'Manjari'" lang="ml">
+<p class="head" style="font-weight:700;letter-spacing:0;line-height:1.45">ഇന്നത്തെ പണി ഇന്നുതന്നെ</p>
+<p class="sub" style="line-height:1.7">നിങ്ങളുടെ കടയിലെ കണക്ക് ഒരിടത്ത് സൂക്ഷിക്കൂ.</p>
+<div class="row"><span class="btn" style="font-weight:700">ഇന്നത്തെ</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Malayalam</b><span>Anek Malayalam + Manjari</span><span>Malayalam apps, news, services</span></figcaption>
+</figure>
+<figure>
+<div class="screen" style="--bg:#FAFAFA;--surface:#FFFFFF;--ink:#171717;--muted:#5C5C5C;--line:#E4E4E4;--accent:#1F4FD8;--on:#FFFFFF;--d:'Anek Odia';--t:'Noto Sans Oriya';--m:'Noto Sans Oriya'" lang="or">
+<p class="head" style="font-weight:700;letter-spacing:0;line-height:1.45">ଆଜିର କାମ ଆଜି</p>
+<p class="sub" style="line-height:1.7">ଆପଣଙ୍କ ଦୋକାନର ହିସାବ ଗୋଟିଏ ସ୍ଥାନରେ ରଖନ୍ତୁ।</p>
+<div class="row"><span class="btn" style="font-weight:600">ଆଜିର</span><span class="meta">1,248 · 12:45</span></div>
+</div>
+<figcaption><b>Odia</b><span>Anek Odia + Noto Sans Oriya</span><span>Odia apps, public information</span></figcaption>
+</figure>
+</div></section>
+</body>
+</html>

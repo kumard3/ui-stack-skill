@@ -33,8 +33,9 @@ Write three lines and show them to the user:
 
 Helpers from other authors can do more in a lane: [references/helpers.md](references/helpers.md). Optional.
 
-## 4. Pick type and colour
+## 4. Pick a layout, type and colour
 
+- Layout: read [references/layouts.md](references/layouts.md) and choose the shape of the first screen by what the visitor came for. Models draw the same page for every business: headline left, two buttons, picture right. Existing screens keep their order unless the user asks for a new layout.
 - Font: read the index table at the top of [references/fonts.md](references/fonts.md), choose one style by character and "fits", then read only that style's section (the file is long). Say its name. Keep a real brand font if there is one. If the user wants to choose by eye, open `preview/fonts.html` for them.
 - Colour: the style names a palette; all of them are in [references/color.md](references/color.md). A real brand colour replaces the accent.
 - Do not fall back to Inter, Space Grotesk or Playfair Display out of habit.
@@ -56,6 +57,7 @@ Product:
 Character:
 World:
 Lane:
+Layout:
 Font style:
 Palette:
 Checks:

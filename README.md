@@ -1,10 +1,18 @@
 # ui-stack
 
-An agent skill for when your app looks AI made. It looks at your product, picks one of 57 font styles and a colour palette, builds or cleans up the screens, and checks them at phone, tablet and desktop width.
+An agent skill for when your app looks AI made. It looks at your product, picks a layout, one of 57 font styles and a colour palette, builds or cleans up the screens, and checks them at phone, tablet and desktop width.
 
 ![The same bicycle shop page before and after](assets/before-after.png)
 
 A real run, not a mock up: [the plain demo page](assets/demo-before.html) was given to Claude Code (Sonnet) with this skill installed and the message "My page index.html looks AI-made. Fix it. I am not around to answer questions, so decide yourself." [This is what it wrote](assets/demo-after.html). It also removed claims that looked invented and asked for a phone number. Your results will differ from run to run.
+
+## Why it picks a layout first
+
+On 27 December 2026 I asked Claude, ChatGPT and Gemini for landing pages for the same five businesses: a bakery, a gym, a law office, an invoice app and a reading app for kids. 14 pages came back. All 14 had the big headline on the left with a button under it, and 13 had the picture or a card on the right.
+
+![Five pages by Claude without the skill, and the same five requests with the skill](assets/layouts.jpg)
+
+Top row: Claude Opus 5.6, one plain request each. Bottom row: the same model and the same requests with this skill, where it could also check its own screenshots. The gym opens with a timetable you can book from, the law office opens with a marked contract. One run each, so yours will look different.
 
 [See all 57 font styles](preview/fonts.png), or open `preview/fonts.html` in a browser.
 
@@ -38,7 +46,8 @@ If the skill does not start by itself, call it by name: `/ui-stack` in Claude Co
 
 | File | What it holds |
 |---|---|
-| `SKILL.md` | the flow: look, name the product, pick a lane, pick type and colour, build, check |
+| `SKILL.md` | the flow: look, name the product, pick a lane, pick a layout, type and colour, build, check |
+| `references/layouts.md` | 15 first screen layouts, what each one fits, how to build it for desktop and phone |
 | `references/fonts.md` | 57 font styles with weights, spacing, licence, CSS import and npm packages |
 | `references/color.md` | 12 palettes, contrast checked |
 | `references/spacing.md`, `type-scale.md`, `copy.md` | exact values and writing rules |

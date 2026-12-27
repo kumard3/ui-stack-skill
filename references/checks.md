@@ -37,7 +37,7 @@ Open every one. The script cannot see these:
 
 ## 5. Tells that must be gone
 
-Purple to blue gradients, gradient text, glows, glass blur cards, emoji icons, "New" badges with sparkles, tracked caps labels, three identical feature cards with icon squares, fake browser windows, fake stats, pulsing dots, everything centered.
+Purple to blue gradients, gradient text, glows, glass blur cards, emoji icons, "New" badges with sparkles, tracked caps labels, headline left with two buttons and a picture right when nobody chose it, three identical feature cards with icon squares, fake browser windows, fake stats, pulsing dots, everything centered.
 
 ## Native apps
 

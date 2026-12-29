@@ -52,8 +52,7 @@ If the skill does not start by itself, call it by name: `/ui-stack` in Claude Co
 | `references/color.md` | 12 palettes, contrast checked |
 | `references/spacing.md`, `type-scale.md`, `copy.md` | exact values and writing rules |
 | `references/checks.md` | what must be true before the work is done |
-| `references/helpers.md` | other people's tools that pair well with this |
-| `scripts/check.mjs` | screenshots at 390, 768, 1440 and a short list of faults (Node 22+ and Chrome, no packages) |
+| `scripts/check.mjs` | screenshots at 390, 768, 1440 and a short list of faults. Opens only local files and localhost (Node 22+ and Chrome, no packages) |
 | `scripts/fonts.mjs` | rebuilds the font files and verifies every font and palette (needs internet) |
 
 ## Licence
@@ -64,7 +63,7 @@ The fonts are not part of this repository and keep their own licences. Most come
 
 ## Credits
 
-No text or code was copied from these projects. They shaped how I work, and each can be added on top (see [helpers](references/helpers.md)).
+No text or code was copied from these projects. They shaped how I work. The skill does not install or call any of them.
 
 - [unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky ([@heydamir](https://x.com/heydamir)), CC BY 4.0
 - [Hallmark](https://github.com/nutlope/hallmark) by Together AI, MIT

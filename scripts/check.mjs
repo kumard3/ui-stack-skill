@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Screenshots a page and reports low contrast, sideways scroll, fonts that did not load,
 // off-grid spacing and small tap targets. Needs Node 22+ and Chrome. No packages.
-//   node check.mjs <url|file.html> [--out dir] [--widths 390,768,1440]
+// Opens only the user's own page: a local file or localhost.
+//   node check.mjs <localhost url|file.html> [--out dir] [--widths 390,768,1440]
 //   node check.mjs --self-test
 import { spawn } from "node:child_process";
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs";
@@ -17,6 +18,11 @@ const CHROME = [
   "/usr/bin/chromium-browser",
   "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
 ].find((p) => p && existsSync(p));
+
+const isLocal = (address) => {
+  const { protocol, hostname } = new URL(address);
+  return protocol === "file:" ? !hostname : /^https?:$/.test(protocol) && /^(localhost|.+\.localhost|127\.0\.0\.1|\[::1\])$/.test(hostname);
+};
 
 const sleep = (ms) => new Promise((done) => setTimeout(done, ms));
 
@@ -124,6 +130,8 @@ async function run(target, widths, outDir) {
       await sleep(300);
       await evaluate(`new Promise(done => document.readyState === "complete" ? done() : addEventListener("load", done)).then(() => document.fonts.ready).then(() => true)`);
       await sleep(700);
+      const landed = await evaluate("location.href");
+      if (!isLocal(landed)) throw new Error(`${target} led to ${landed}, which is not a local page`);
       results[width] = await evaluate(`(${inspect})(${width})`);
       const { cssContentSize } = await send("Page.getLayoutMetrics");
       const shot = await send("Page.captureScreenshot", { captureBeyondViewport: true, clip: { x: 0, y: 0, width, height: Math.ceil(cssContentSize.height), scale: 1 } });
@@ -161,6 +169,8 @@ function report(results, outDir) {
 
 async function selfTest() {
   const assert = (await import("node:assert")).default;
+  for (const own of ["http://localhost:3000/a", "https://shop.localhost", "http://127.0.0.1:8080", "http://[::1]:5173", "file:///tmp/a.html"]) assert.ok(isLocal(own), own);
+  for (const other of ["https://example.com", "http://localhost.example.com", "http://localhost@example.com", "http://127.0.0.1.example.com", "file://server/a.html"]) assert.ok(!isLocal(other), other);
   const dir = mkdtempSync(join(tmpdir(), "ui-check-test-"));
   const file = join(dir, "bad.html");
   writeFileSync(file, `<!doctype html><body style="margin:0;background:#fff"><p style="color:#aaa;padding:13px;font-family:'Nope Sans'">faint</p><div style="width:900px;height:8px"></div><button style="height:20px">x</button>`);
@@ -181,9 +191,13 @@ const widths = option("--widths", "390,768,1440").split(",").map(Number);
 
 if (args[0] === "--self-test") await selfTest();
 else if (!args[0]) {
-  console.error("usage: node check.mjs <url|file.html> [--out dir] [--widths 390,768,1440]");
+  console.error("usage: node check.mjs <localhost url|file.html> [--out dir] [--widths 390,768,1440]");
   process.exit(2);
 } else {
   const target = /^(https?|file):/.test(args[0]) ? args[0] : pathToFileURL(resolve(args[0])).href;
+  if (!isLocal(target)) {
+    console.error("check.mjs opens only local files and localhost. Run the project on this machine and give that address.");
+    process.exit(2);
+  }
   process.exitCode = report(await run(target, widths, outDir), outDir) ? 1 : 0;
 }
